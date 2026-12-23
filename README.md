@@ -66,8 +66,8 @@ Este es mi espacio en GitHub. Aquí reúno los proyectos en los que he trabajado
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,html,css,git,github,githubactions,sklearn,windows&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,js,html,css,git,github,githubactions,sklearn,windows&amp;theme=light" alt="Python, JavaScript, HTML, CSS, Git, GitHub, GitHub Actions, scikit-learn y Windows Server">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Chtml%2Ccss%2Cgit%2Cgithub%2Cgithubactions%2Csklearn%2Cwindows&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=py%2Cjs%2Chtml%2Ccss%2Cgit%2Cgithub%2Cgithubactions%2Csklearn%2Cwindows&amp;theme=light" alt="Python, JavaScript, HTML, CSS, Git, GitHub, GitHub Actions, scikit-learn y Windows Server">
 </picture>
 </p>
 
