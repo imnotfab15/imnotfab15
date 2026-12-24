@@ -34,12 +34,12 @@ Este es mi espacio en GitHub. Aquí reúno los proyectos en los que he trabajado
 
 <table>
   <tr>
-    <td width="40%" valign="top"><a href="https://github.com/imnotfab15/minicompilador"><img src="img/minicompilador.webp" width="100%" alt="Panel general del MiniCompilador, con una tarjeta por cada etapa"></a></td>
+    <td width="40%" valign="top"><a href="https://imnotfab15.github.io/minicompilador/"><img src="img/minicompilador.webp" width="100%" alt="Panel general del MiniCompilador, con una tarjeta por cada etapa"></a></td>
     <td width="60%" valign="top">
       <h3>⚙️ MiniCompilador</h3>
       <p>Compilador de un lenguaje propio en español que muestra cada etapa por dentro, de la primera palabra al bytecode.</p>
       <p><code>Python</code> <code>PLY</code></p>
-      <p><a href="https://github.com/imnotfab15/minicompilador">Código</a></p>
+      <p><a href="https://imnotfab15.github.io/minicompilador/">Ver la web</a> · <a href="https://github.com/imnotfab15/minicompilador">Código</a></p>
     </td>
   </tr>
   <tr>
